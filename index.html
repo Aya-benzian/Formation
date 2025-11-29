@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application de Gestion de Tâches</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>TaskMaster</h1>
+            <p>Your Ultimate Task Management Solution</p>
+        </div>
+
+        <div class="card">
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number" id="total-count">0</div>
+                    <div class="stat-label">Total</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="active-count">0</div>
+                    <div class="stat-label">Active</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="completed-count">0</div>
+                    <div class="stat-label">Completed</div>
+                </div>
+            </div>
+
+            <div class="input-section">
+                <input type="text" class="task-input" id="task-input" placeholder="Ajouter une nouvelle tâche...">
+                <button class="add-btn" id="add-btn"><i class="fas fa-plus"></i> Ajouter</button>
+            </div>
+
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all"><i class="fas fa-list"></i> All</button>
+                <button class="filter-btn" data-filter="active"><i class="fas fa-hourglass-half"></i> Active</button>
+                <button class="filter-btn" data-filter="completed"><i class="fas fa-check-double"></i> Completed</button>
+            </div>
+
+            <div class="tasks-container">
+                <div class="tasks-list" id="tasks-list"></div>
+                <div id="empty-state" class="empty-state show">
+                    <p class="empty-title">Aucune tâche à afficher</p>
+                    <p class="empty-subtitle">Ajoutez votre première tâche ci-dessus</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2025 TaskMaster. All Rights Reserved.
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
